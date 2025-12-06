@@ -1,0 +1,6 @@
+
+=== BACKUP RUN (2025-11-20 15:16:38.839911) ===
+Database backup: C:\Users\CLIENT\Downloads\latest\updated\backups\gso_backup_2025-11-20_15-16-38.sql
+Media backup: C:\Users\CLIENT\Downloads\latest\updated\backups\media_backup_2025-11-20_15-16-39.zip
+Old backups cleaned up (older than 7 days)
+=== BACKUP COMPLETED ===
